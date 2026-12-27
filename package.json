@@ -9,7 +9,7 @@
     "start:dev": "cross-env NODE_ENV=development concurrently \"tsc --watch\" \"node --watch dist/main.js\"",
     "seed:accounts": "node dist/scripts/seed-accounts.js",
     "migrate:pharmacy": "node dist/scripts/migrate-from-pharmacy.js",
-    "test": "tsc && node --test --test-reporter=spec \"dist/**/*.test.js\"",
+    "test": "tsc && cross-env TZ=Africa/Cairo node --test --test-reporter=spec \"dist/**/*.test.js\"",
     "test:api": "npm run build && node test/run-api.mjs"
   },
   "keywords": [],
