@@ -1,0 +1,5 @@
+export * from "./user.model"
+export * from "./product.model"
+export * from "./fixedProduct.model"
+export * from "./sale.model"
+export * from "./setup.model"

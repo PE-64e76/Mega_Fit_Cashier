@@ -1,0 +1,45 @@
+{
+  "name": "mega-fit-cashier-backend",
+  "version": "1.0.0",
+  "description": "Mega Fit Cashier API",
+  "main": "./dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "start:dev": "cross-env NODE_ENV=development concurrently \"tsc --watch\" \"node --watch dist/main.js\"",
+    "seed:accounts": "node dist/scripts/seed-accounts.js",
+    "migrate:pharmacy": "node dist/scripts/migrate-from-pharmacy.js",
+    "test": "tsc && node --test --test-reporter=spec \"dist/**/*.test.js\"",
+    "test:api": "npm run build && node test/run-api.mjs"
+  },
+  "keywords": [],
+  "author": "Pierre Emad",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.8.0",
+    "nodemailer": "^10.6.4",
+    "redis": "^6.1.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.1.1",
+    "@types/nodemailer": "^8.0.1",
+    "concurrently": "^10.0.3",
+    "cross-env": "^10.1.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
